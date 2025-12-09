@@ -1,0 +1,17 @@
+name: ChatManager
+version: '1.0'
+main: ChatManager.ChatManager
+api-version: '1.20'
+commands:
+  ClearChat:
+    usage: /clearchat
+    aliases: cc
+    permission: ChatManager.clearchat
+    permission-message: You do not have the required permission to use this command!
+    description: Clears the chat.
+  MuteChat:
+    usage: /mutechat
+    aliases: chatmute
+    permission-message: You do not have the required permission to use this command!
+    permission: ChatManager.mutechat
+    description: Mutes the chat
